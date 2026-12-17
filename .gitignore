@@ -29,3 +29,6 @@ catboost_info/
 
 # local editor settings
 .vscode/
+
+# personal recording aids
+/reports/loom_guide.*
