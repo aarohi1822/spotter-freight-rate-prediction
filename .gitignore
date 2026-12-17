@@ -26,3 +26,6 @@ catboost_info/
 # provided assessment material not needed to run the solution
 /assessment_instructions.md
 /*.pdf
+
+# local editor settings
+.vscode/
