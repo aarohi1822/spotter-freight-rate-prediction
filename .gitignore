@@ -1,0 +1,28 @@
+# environments / caches
+.venv
+.venv.nosync/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+catboost_info/
+.DS_Store
+
+# raw provided inputs (not redistributed; see README "Data placement")
+/train-test.csv
+/validation.csv
+/validation-predictions-template.csv
+/december-chart-inputs.csv
+/data/train_test.csv
+/data/validation.csv
+/data/validation_predictions_template.csv
+# data/december_chart_inputs.csv IS committed (filled deliverable)
+
+# large model artifacts
+*.pkl
+*.joblib
+*.cbm
+
+# provided assessment material not needed to run the solution
+/assessment_instructions.md
+/*.pdf
