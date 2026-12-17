@@ -5,7 +5,7 @@ The final model is a **trimmed Ridge regression on log(rate)**, chosen with **ti
 Expected error is about **$100 MAE / 4.4% MAPE**, consistent across rolling-origin folds, a two-month-ahead holdout, and simulated unseen cities.
 
 - Report: [reports/report.pdf](reports/report.pdf) (also [reports/report.docx](reports/report.docx))
-- Loom walkthrough: https://www.loom.com/share/f14580dc58fb4406b04225880b1b82b5
+- Loom walkthrough: https://www.loom.com/share/e9361f1c0716402585ce79b96a3d5cf2
 - December chart (from the unmodified `score.py`): [scorer_results/candidate_december.png](scorer_results/candidate_december.png)
 
 ## Results
