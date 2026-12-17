@@ -1,0 +1,9 @@
+features,split,MAE,MAPE,MAE_clean
+"without quote_signal, MI=none",random 5-fold,133.5 ± 2.7,6.05,84.0
+"without quote_signal, MI=none",time rolling 1-month,183.3 ± 30.5,8.04,130.6
+"without quote_signal, MI=raw",random 5-fold,132.5 ± 2.2,6.02,82.9
+"without quote_signal, MI=raw",time rolling 1-month,183.1 ± 27.7,8.04,130.4
+"with quote_signal, MI=none",random 5-fold,131.9 ± 2.6,5.99,82.3
+"with quote_signal, MI=none",time rolling 1-month,175.8 ± 17.3,7.57,123.0
+"with quote_signal, MI=raw",random 5-fold,131.6 ± 2.2,5.96,82.1
+"with quote_signal, MI=raw",time rolling 1-month,175.9 ± 15.8,7.60,123.0

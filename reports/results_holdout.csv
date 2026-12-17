@@ -1,0 +1,7 @@
+model,MAE,RMSE,MAPE %,MAE clean,bias %
+B1 global median rpm x distance,257.0,684.2,11.63,203.7,-0.95
+"B2 lane+equipment rpm, hierarchical fallback",133.2,637.7,5.79,77.7,-0.86
+"B3 Ridge log(rate), plain",102.7,631.6,4.51,46.7,-0.76
+"Ridge log(rate), trimmed",99.0,631.4,4.36,42.9,-0.75
+CatBoost log(rate),109.3,633.2,4.86,53.5,-0.77
+Ridge + LightGBM residual,96.5,630.5,4.24,40.5,-0.74
